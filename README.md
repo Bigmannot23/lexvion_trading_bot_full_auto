@@ -1,35 +1,17 @@
-# Lexvion Trading Bot 💹
+# Experimental Options Trading System
 
-🚀 **Elevator pitch:** A modular options trading system that connects data ingestion, signal stacking, order preparation and human‑in‑the‑loop execution. By combining automation with operator oversight, it enables disciplined, audit‑ready trading.
+Historical financial engineering prototype · 2025
 
-### Part of the Operator Meta Portfolio:
-[Meta Portfolio](https://github.com/Bigmannot23/meta_portfolio) · [Operator Metrics Dashboard](https://github.com/Bigmannot23/operator_metrics_dashboard) · [AI Code Review Bot](https://github.com/Bigmannot23/ai_code_review_bot) · [Onboarding Assistant](https://github.com/Bigmannot23/Onboarding_Assistant) · [Job Offer Factory](https://github.com/Bigmannot23/job_offer_factory_autorun) · [Lexvion Compliance Engine](https://github.com/Bigmannot23/lexvion) · [Trading Bot](#) · [Leadscore API](https://github.com/Bigmannot23/operators-leadscore-api)
+This repository explores market-data processing, signal calculations, order preparation and experimental broker integration.
 
-### Proof‑of‑ROI
-While the bot is designed for research and internal use, it has demonstrated the ability to run end‑to‑end trades with proper risk management. The inclusion of Lexvion evidence logging ensures all decisions are auditable.
+Several data integrations are incomplete or illustrative. Some historical research observations use simulated data.
 
-### What it does
-- **Data ingestion:** Pulls options data, market indicators and custom metrics.
-- **Signal stacking:** Aggregates signals using heuristics or models to determine candidate trades.
-- **Order preparation:** Prepares orders with size, strike and expiry; applies risk constraints.
-- **Human approval:** Requires a human to approve the trade before execution, ensuring operator control.
-- **Execution & audit:** Executes trades via broker API and logs evidence with Lexvion.
+The execution script can submit orders automatically when configured with brokerage access.
 
-### Why it matters
-Trading systems are complex and risky. This bot shows how to automate repetitive parts while keeping humans in the loop, ensuring compliance, transparency and learning.
+**Do not connect this archived prototype to a live brokerage account.**
 
-### Quickstart
-1. Install dependencies and set up API keys in a `.env` file.
-2. Run the ingestion scripts to populate data caches.
-3. Review the generated signals and adjust the risk profile.
-4. Approve trades via the CLI or dashboard.
-5. Check Lexvion for audit logs.
+The project has no independently verified investment track record. Its risk controls, execution reliability and profitability have not been established.
 
-### Operator principles
-Automation first (collect and process data), modularity (replace each component), operator focus (human approval), compounding learning (logs feed into future strategies).
+This project is separate from Financial Intelligence Factory (FIF), the current flagship development project of Lexvion Solutions.
 
-### Related projects
-- Integrates with **[Lexvion Compliance Engine](https://github.com/Bigmannot23/lexvion)** for audit logging.
-- See **[Meta Portfolio](https://github.com/Bigmannot23/meta_portfolio)** for the overall timeline and philosophy.
-
----
+[Explore FIF](https://financial-intelligence-factory.pages.dev/)

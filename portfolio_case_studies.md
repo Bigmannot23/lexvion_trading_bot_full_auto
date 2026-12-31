@@ -1,40 +1,27 @@
+# Engineering examples | 2025 archive
 
-# Portfolio Highlights
+## [Evidence Management](https://github.com/Bigmannot23/lexvion)
 
-## Lexvion – Audit‑By‑Default Compliance Platform
+The project explores collecting event records, signing entries, packaging evidence and displaying it in a browser.
 
-**Problem:** Startups struggle to prove compliance; evidence is scattered across logs, configs and policies.
+Signing can fail and an entry can be written without a signature. The archive establishes neither regulatory compliance nor measured reductions in audit costs.
 
-**Solution:** Built Lexvion, a FastAPI service that generates timestamped audit bundles containing logs, configs and policies, signed with SHA‑256.  Delivered a self‑serve Trust Center so auditors can download the latest bundle with one click.
+## [Lead Scoring API](https://github.com/Bigmannot23/operators-leadscore-api)
 
-**Outcome:** Eliminated last‑minute audit scrambles; ensured evidence integrity with cryptographic signatures.
+The FastAPI prototype validates input and calculates a score using explicit rules. The response explains which factors contributed to the score.
 
----
+The rules do not establish a probability of conversion. The archive does not establish customer adoption, sales improvement or production security.
 
-## OperatorOS Leadscore API
+## [Job Offer Factory](https://github.com/Bigmannot23/job_offer_factory_autorun)
 
-**Problem:** Sales teams waste time chasing unqualified leads without context.
+The archive contains five application records and examples of tailored résumés, cover letters, outreach drafts and follow-up calendars.
 
-**Solution:** Developed a microservice that scores inbound leads and explains the factors driving the score.  Built with Python, FastAPI and Pydantic; secured with API keys and deployed on Render.
+A status in a tracker does not verify submission, interview results or time saved. The public files do not reproduce the full process that produced the examples.
 
-**Outcome:** Enabled instant prioritisation of leads and created hooks for Slack/CRM integrations, saving hours for sales reps.
+## [Trading Research Prototype](https://github.com/Bigmannot23/lexvion_trading_bot_full_auto)
 
----
+The scripts illustrate momentum calculations, signal combination and preparation of orders from a CSV file.
 
-## Job Offer Factory Autorun
+Some inputs are simulated or incomplete. The script can submit orders without prompting. A printed or submitted order does not establish a fill. No verified investment track record is provided.
 
-**Problem:** Applying for jobs is tedious and generic applications get ignored.
-
-**Solution:** Created an automated pipeline that parses job descriptions, scores fit, tailors resumes and cover letters and logs every application.  Outputs an action dashboard and tracker to stay organised.
-
-**Outcome:** Reduced application time from hours to minutes per job while increasing personalisation and follow‑ups.
-
----
-
-## Options Trading Bot
-
-**Problem:** Retail traders lack systematic tools to execute complex options strategies with risk management.
-
-**Solution:** Built a modular trading bot that ingests market data, stacks signals and prepares orders requiring human approval.  Configurable risk parameters ensure trades stay within tolerance.
-
-**Outcome:** Demonstrated the ability to design end‑to‑end systems with audit logging and human‑in‑the‑loop control, applicable beyond finance.
+[Historical portfolio](https://github.com/Bigmannot23/meta_portfolio) · [FIF Earnings Bridge](https://github.com/Bigmannot23/fif-earnings-bridge)

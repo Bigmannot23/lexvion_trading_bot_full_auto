@@ -1,22 +1,14 @@
 {
-  "name": "Lexvion Trading Bot",
-  "description": "A modular options trading system that connects data ingestion, signal stacking, order preparation and human-in-the-loop execution. By combining automation with operator oversight, it enables disciplined, audit-ready trading.",
+  "name": "Trading Research Prototype",
+  "description": "Archived 2025 prototype. The scripts illustrate momentum calculations, signal combination and preparation of orders from a CSV file. Some inputs are simulated or incomplete. The script can submit orders without prompting. A printed or submitted order does not establish a fill. No verified investment track record is provided.",
   "usage": [
-    "Install dependencies and set up broker API keys in a `.env` file.",
-    "Run data ingestion scripts to populate caches.",
-    "Review generated signals and adjust the risk profile.",
-    "Approve trades via the CLI or dashboard before execution.",
-    "Inspect Lexvion for audit logs of executed trades."
+    "Read the signal calculations and the historical input notes. The execution script uses a simplified risk estimate and can count printed orders as executed. Do not connect it to a live brokerage account."
   ],
   "architecture": [
-    "Data ingestion pulls options data, market indicators and custom metrics.",
-    "Signal stacking aggregates heuristics or model outputs to determine candidate trades.",
-    "Order preparation computes size, strike and expiry while applying risk constraints.",
-    "Human approval requires operators to confirm or reject trades.",
-    "Execution sends orders to the broker API and logs evidence via Lexvion."
+    "Experimental financial data and order-processing workflows"
   ],
-  "inputs": "Project-specific inputs (see usage)",
-  "outputs": "Project-specific outputs (see usage)",
+  "inputs": "Historical or simulated market inputs and example orders",
+  "outputs": "Illustrative signal calculations and order instructions",
   "tags": [
     "lexvion",
     "trading",
